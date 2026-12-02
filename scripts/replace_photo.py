@@ -29,12 +29,17 @@ def get(url, binary=False):
 
 
 def lead_image(title):
+    # "ja:秋田犬" reads the lead image of another language's article.
+    api = API
+    lang, colon, rest = title.partition(":")
+    if colon and len(lang) in (2, 3) and lang.isalpha():
+        api, title = "https://%s.wikipedia.org/w/api.php" % lang, rest
     query = urllib.parse.urlencode({
         "action": "query", "format": "json", "redirects": 1,
         "prop": "pageimages", "piprop": "thumbnail|name",
         "pithumbsize": WIDTH, "titles": title,
     })
-    pages = get(API + "?" + query)["query"]["pages"]
+    pages = get(api + "?" + query)["query"]["pages"]
     page = next(iter(pages.values()))
     thumb = page.get("thumbnail", {}).get("source")
     return thumb, page.get("pageimage")
