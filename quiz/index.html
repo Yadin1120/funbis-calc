@@ -272,7 +272,7 @@
       <div class="score" id="statsSub"></div>
     </header>
     <div class="stat-big" id="statBig"></div>
-    <h3 class="sec">לפי משפחת גזעים (מהחלשה לחזקה)</h3>
+    <h3 class="sec">לפי סוג כלב (מהחלש לחזק)</h3>
     <div class="rows" id="statFamilies"></div>
     <h3 class="sec">הגזעים שאתה הכי מבלבל ביניהם</h3>
     <div class="rows" id="statConfusions"></div>
@@ -336,7 +336,7 @@ function loadProgress() {
   const st = progress.stats;
   if (!st.choice) st.choice = { answered: 0, correct: 0 };
   if (!st.typing) st.typing = { answered: 0, correct: 0 };
-  if (!st.families) st.families = {};      // family -> [correct, answered]
+  if (!st.breeds) st.breeds = {};          // slug -> [correct, answered]
   if (!st.confusions) st.confusions = {};  // "right|picked" -> times
   progress.typing = !!progress.typing;
 }
@@ -417,25 +417,32 @@ function judge(typed, breed) {
 
 /* ---------- statistics ---------- */
 
-const FAMILY_NAMES = {
-  wolf_shepherd: "רועים זאביים", spitz: "שפיצים ונורדיים", primitive: "כלבים קדומים",
-  retriever_setter: "רטריברים וסטרים", spaniel: "ספנייליים", pointer: "פוינטרים",
-  scenthound: "כלבי ריח", sighthound: "כלבי ראייה (גרייהאונדים)", mastiff: "מסטיפים",
-  bully: "בולדוגים ובול טרייר", black_tan: "שחור-חום חלק", white_guardian: "שומרי עדר לבנים",
-  mountain: "כלבי הרים גדולים", shaggy: "פרוותיים ומסולסלים", herding: "כלבי רעייה",
-  terrier: "טריירים", small_white: "קטנים ולבנים", toy_flatface: "קטנים עם פנים שטוחות",
-  toy_tiny: "גזעי צעצוע",
+/* Breed types for the statistics screen -- what the breed was bred for,
+   not how it looks (the look-alike families above drive the wrong answers). */
+const TYPES = {
+  herding: ["רועים", "german-shepherd belgian-shepherd belgian-malinois dutch-shepherd white-swiss-shepherd picardy-shepherd saarloos-wolfdog border-collie australian-shepherd rough-collie shetland-sheepdog australian-kelpie australian-cattle-dog australian-stumpy-tail-cattle-dog welsh-corgi english-shepherd mudi pumi puli bergamasco-shepherd old-english-sheepdog bearded-collie bouvier-des-flandres beauceron"],
+  guard: ["כלבי שמירה ועבודה", "rottweiler dobermann boxer cane-corso bullmastiff english-mastiff neapolitan-mastiff dogue-de-bordeaux spanish-mastiff great-dane dogo-argentino perro-majorero shar-pei american-bulldog shepweiler st-bernard newfoundland-dog bernese-mountain-dog kangal-shepherd-dog caucasian-shepherd-dog central-asian-shepherd-dog akbash pyrenean-mountain-dog abruzzo-maremma-sheepdog bucovina-shepherd-dog mioritic aidi himalayan-sheepdog komondor"],
+  scenthound: ["כלבי ציד – ריח", "beagle basset-hound bloodhound dachshund rhodesian-ridgeback"],
+  sighthound: ["כלבי ציד – ראייה", "afghan-hound greyhound whippet italian-greyhound saluki sloughi azawakh borzoi galgo-espanol irish-wolfhound"],
+  pointer: ["כלבי ציד מצביעים", "german-shorthaired-pointer vizsla weimaraner english-setter irish-setter gordon-setter spinone-italiano"],
+  retriever: ["כלבי הבאה ומים", "labrador-retriever golden-retriever flat-coated-retriever chesapeake-bay-retriever english-cocker-spaniel cocker-spaniel field-spaniel sussex-spaniel english-springer-spaniel portuguese-water-dog"],
+  terrier: ["טריירים", "airedale-terrier irish-terrier fox-terrier wire-fox-terrier jack-russell-terrier border-terrier cairn-terrier scottish-terrier west-highland-white-terrier norfolk-terrier bull-terrier american-pit-bull-terrier american-staffordshire-terrier staffordshire-bull-terrier manchester-terrier rat-terrier teddy-roosevelt-terrier american-hairless-terrier"],
+  spitz: ["שפיצים וכלבים קדומים", "siberian-husky alaskan-malamute samoyed akita american-akita shiba-inu japanese-spitz german-spitz keeshond chow-chow schipperke basenji canaan-dog dingo new-guinea-singing-dog pariah-dog thai-ridgeback telomian xoloitzcuintle"],
+  companion: ["כלבי לוויה ונוי", "chihuahua pug poodle shih-tzu maltese pekingese french-bulldog bulldog cavalier-king-charles-spaniel bichon-frise lhasa-apso tibetan-terrier boston-terrier papillon bolognese japanese-chin griffon-bruxellois chinese-crested-dog yorkshire-terrier morkie miniature-pinscher dalmatian mongrel"],
 };
+const TYPE = {};
+for (const [type, [, list]] of Object.entries(TYPES)) {
+  for (const slug of list.split(" ")) TYPE[slug] = type;
+}
 
 function record(breed, right, picked) {
   const st = progress.stats;
   const bucket = progress.typing ? st.typing : st.choice;
   bucket.answered++;
   if (right) bucket.correct++;
-  const fam = FAMILY[breed.slug] || "other";
-  const f = st.families[fam] || (st.families[fam] = [0, 0]);
-  f[1]++;
-  if (right) f[0]++;
+  const per = st.breeds[breed.slug] || (st.breeds[breed.slug] = [0, 0]);
+  per[1]++;
+  if (right) per[0]++;
   if (!right && picked) {
     const key = breed.slug + "|" + picked.slug;
     st.confusions[key] = (st.confusions[key] || 0) + 1;
@@ -467,7 +474,14 @@ function showStats() {
     $("statBig").appendChild(d);
   });
 
-  const fams = Object.entries(st.families)
+  const totals = {};
+  for (const [slug, [c, t]] of Object.entries(st.breeds)) {
+    const type = TYPE[slug] || "other";
+    const sum = totals[type] || (totals[type] = [0, 0]);
+    sum[0] += c;
+    sum[1] += t;
+  }
+  const fams = Object.entries(totals)
     .filter(([, [, t]]) => t > 0)
     .sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]);
   const famBox = $("statFamilies");
@@ -478,7 +492,7 @@ function showStats() {
     const row = document.createElement("div");
     row.className = "row";
     row.innerHTML = '<div class="top"><span></span><b></b></div><div class="meter"><i></i></div>';
-    row.querySelector("span").textContent = FAMILY_NAMES[fam] || "אחר";
+    row.querySelector("span").textContent = (TYPES[fam] || ["אחר"])[0];
     row.querySelector("b").textContent = p + "% (" + c + "/" + t + ")";
     const bar = row.querySelector("i");
     bar.style.width = p + "%";
