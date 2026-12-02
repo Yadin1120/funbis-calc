@@ -1,0 +1,44 @@
+name: Replace breed photo
+
+# Manual only. Swaps a breed's quiz photo for the lead image of its English
+# Wikipedia article, e.g. slugs: "azawakh" or "akita=Akita (dog)".
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Breed slugs, space separated (slug or slug=Article title)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dog-quiz
+  cancel-in-progress: false
+
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Download the new photos
+        env:
+          SLUGS: ${{ inputs.slugs }}
+        run: python3 scripts/replace_photo.py $SLUGS
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images
+          if git diff --staged --quiet; then
+            echo "No photo changed."
+          else
+            git commit -m "Replace breed photo: ${{ inputs.slugs }}"
+            git push
+          fi
