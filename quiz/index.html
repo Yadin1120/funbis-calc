@@ -558,7 +558,7 @@ function showError(html) {
 async function load() {
   let data;
   try {
-    const response = await fetch(DATA_ROOT + "breeds.json", { cache: "no-cache" });
+    const response = await fetch(DATA_ROOT + "breeds.json?t=" + Date.now(), { cache: "no-store" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     data = await response.json();
   } catch (err) {
@@ -737,8 +737,13 @@ function showQuestion() {
     $("spinner").style.display = "none";
     backdrop.style.backgroundImage = 'url("' + img.src + '")';
   };
-  img.onerror = () => { $("spinner").textContent = "התמונה לא נטענה"; };
-  img.src = DATA_ROOT + breed.images[Math.floor(Math.random() * breed.images.length)];
+  // If a photo will not load, try the breed's other photos before giving up.
+  const tries = shuffle(breed.images);
+  img.onerror = () => {
+    if (tries.length) img.src = DATA_ROOT + tries.shift();
+    else $("spinner").textContent = "התמונה לא נטענה";
+  };
+  img.src = DATA_ROOT + tries.shift();
 
   const box = $("options");
   box.innerHTML = "";
