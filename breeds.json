@@ -4,11 +4,9 @@
     "name_en": "German Shepherd",
     "name_he": "רועה גרמני",
     "images": [
-      "images/german-shepherd/1.jpg",
-      "images/german-shepherd/2.jpg",
-      "images/german-shepherd/3.jpg"
+      "images/german-shepherd/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 92,
     "fact": "הרועה הגרמני משתתף בהרבה ביותים המפורסמים ביותר הם השפווילר (שילוב של רועה גרמני ורוטוויילר).",
     "fact_version": 3
@@ -18,12 +16,10 @@
     "name_en": "dingo",
     "name_he": "דינגו",
     "images": [
-      "images/dingo/1.jpg",
-      "images/dingo/2.jpg",
-      "images/dingo/3.jpg"
+      "images/dingo/1.jpg"
     ],
-    "image_count": 3,
-    "sitelinks": 88,
+    "image_count": 1,
+    "sitelinks": 87,
     "fact": "כיום הדינגו ממלא את מקומו של זאב הכיס שנכחד כנראה ב-1936, והוא מווסת ומבריא את אוכלוסיית יונקי הכיס באוסטרליה על ידי טריפת החלשים והחולים.",
     "fact_version": 3
   },
@@ -32,11 +28,9 @@
     "name_en": "Labrador Retriever",
     "name_he": "לברדור רטריבר",
     "images": [
-      "images/labrador-retriever/1.jpg",
-      "images/labrador-retriever/2.jpg",
-      "images/labrador-retriever/3.jpg"
+      "images/labrador-retriever/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 81,
     "fact": "הלברדור-רטריבר הוכר לראשונה כגזע על ידי ההתאחדות האנגלית לכלבנות ב-1903. הגזע נרשם בהתאחדות האמריקאית ב-1917.",
     "fact_version": 3
@@ -66,20 +60,6 @@
     "fact_version": 3
   },
   {
-    "slug": "golden-retriever",
-    "name_en": "Golden Retriever",
-    "name_he": "גולדן רטריבר",
-    "images": [
-      "images/golden-retriever/1.jpg",
-      "images/golden-retriever/2.jpg",
-      "images/golden-retriever/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 69,
-    "fact": "זהו אחד הגזעים הנפוצים ביותר בישראל.",
-    "fact_version": 3
-  },
-  {
     "slug": "bulldog",
     "name_en": "Bulldog",
     "name_he": "בולדוג אנגלי",
@@ -89,6 +69,18 @@
     "image_count": 1,
     "sitelinks": 69,
     "fact": "הבולדוג סווג לראשונה ככזה במהלך שנות ה-30 של המאה ה-17, באנגליה, וטופח במקורו ללוחמת שוורים.",
+    "fact_version": 3
+  },
+  {
+    "slug": "golden-retriever",
+    "name_en": "Golden Retriever",
+    "name_he": "גולדן רטריבר",
+    "images": [
+      "images/golden-retriever/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 69,
+    "fact": "זהו אחד הגזעים הנפוצים ביותר בישראל.",
     "fact_version": 3
   },
   {
@@ -120,11 +112,9 @@
     "name_en": "Akita",
     "name_he": "אקיטה",
     "images": [
-      "images/akita/1.jpg",
-      "images/akita/2.jpg",
-      "images/akita/3.jpg"
+      "images/akita/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 65,
     "fact": "לראשונה בהיסטוריה, בשנת 1695 הקים \"שוגון הכלב\" שני בתי מחסה לכלבים, שכל אחד מהם השתרע על שטח של 130 דונם במבנה טופוגרפי של הרים וצמחייה סבוכה.",
     "fact_version": 3
@@ -139,20 +129,6 @@
     "image_count": 1,
     "sitelinks": 62,
     "fact": "מקורו של הגזע בסין, שם פותח לפני מאות שנים, ככלב שעשועים לקיסרים משושלת צ'אנג, והוכר כגזע בשנת 400 לפני הספירה.",
-    "fact_version": 3
-  },
-  {
-    "slug": "siberian-husky",
-    "name_en": "Siberian Husky",
-    "name_he": "האסקי סיבירי",
-    "images": [
-      "images/siberian-husky/1.jpg",
-      "images/siberian-husky/2.jpg",
-      "images/siberian-husky/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 62,
-    "fact": "בשל תפקידם ההיסטורי ככלבי מזחלות, ביכולתם להסתגל במהירות לתנאי מזג אוויר קשים ביותר.",
     "fact_version": 3
   },
   {
@@ -192,6 +168,18 @@
     "fact_version": 3
   },
   {
+    "slug": "siberian-husky",
+    "name_en": "Siberian Husky",
+    "name_he": "האסקי סיבירי",
+    "images": [
+      "images/siberian-husky/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 61,
+    "fact": "בשל תפקידם ההיסטורי ככלבי מזחלות, ביכולתם להסתגל במהירות לתנאי מזג אוויר קשים ביותר.",
+    "fact_version": 3
+  },
+  {
     "slug": "great-dane",
     "name_en": "Great Dane",
     "name_he": "דני ענק",
@@ -220,11 +208,9 @@
     "name_en": "border collie",
     "name_he": "בורדר קולי",
     "images": [
-      "images/border-collie/1.jpg",
-      "images/border-collie/2.jpg",
-      "images/border-collie/3.jpg"
+      "images/border-collie/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 58,
     "fact": "בספרו של הפרופסור לפסיכולוגיה סטאנלי קורן \"האינטליגנציה של הכלבים\", המדרג אינטליגנציית כלבים לפי ביצועיהם בשני משתנים (\"הבנה של פקודות חדשות\" ו\"ציות לפקודה הראשונה\"), דורג הבורדר קולי ראשון בקבוצה \"הכלבים החכמים ביותר\" מתוך 80…",
     "fact_version": 3
@@ -254,6 +240,18 @@
     "fact_version": 3
   },
   {
+    "slug": "yorkshire-terrier",
+    "name_en": "Yorkshire Terrier",
+    "name_he": "יורקשייר טרייר",
+    "images": [
+      "images/yorkshire-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 54,
+    "fact": "ואולם, במשך חייו הקצרים זכה ביותר מ-70 פרסים בתצוגות כלבים שונות, ומילא, כאמור, תפקיד חשוב בעיצובו של הגזע, כפי שהוא נראה היום.",
+    "fact_version": 3
+  },
+  {
     "slug": "afghan-hound",
     "name_en": "Afghan Hound",
     "name_he": "כלב אפגני",
@@ -261,22 +259,8 @@
       "images/afghan-hound/1.jpg"
     ],
     "image_count": 1,
-    "sitelinks": 54,
+    "sitelinks": 53,
     "fact": "הכלב האפגני קיים כבר אלפי שנים, והוא אחד מגזעי הכלבים העתיקים ביותר.",
-    "fact_version": 3
-  },
-  {
-    "slug": "yorkshire-terrier",
-    "name_en": "Yorkshire Terrier",
-    "name_he": "יורקשייר טרייר",
-    "images": [
-      "images/yorkshire-terrier/1.jpg",
-      "images/yorkshire-terrier/2.jpg",
-      "images/yorkshire-terrier/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 54,
-    "fact": "ואולם, במשך חייו הקצרים זכה ביותר מ-70 פרסים בתצוגות כלבים שונות, ומילא, כאמור, תפקיד חשוב בעיצובו של הגזע, כפי שהוא נראה היום.",
     "fact_version": 3
   },
   {
@@ -284,11 +268,9 @@
     "name_en": "greyhound",
     "name_he": "גרייהאונד",
     "images": [
-      "images/greyhound/1.jpg",
-      "images/greyhound/2.jpg",
-      "images/greyhound/3.jpg"
+      "images/greyhound/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 53,
     "fact": "גרייהאונד (באנגלית: Greyhound) הוא גזע כלבים השייך למשפחת כלבי הרוח ונחשב לכלב המהיר ביותר.",
     "fact_version": 3
@@ -330,20 +312,6 @@
     "fact_version": 3
   },
   {
-    "slug": "maltese",
-    "name_en": "Maltese",
-    "name_he": "כלב מלטזי",
-    "images": [
-      "images/maltese/1.jpg",
-      "images/maltese/2.jpg",
-      "images/maltese/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 50,
-    "fact": "הגזע הובא לראשונה לישראל בשנת 1979 על ידי יאיר צברי, הגורים הובאו מחוות הגידול בדרום אפריקה והפכו לפופולריים מאוד משנות ה-80 ועד היום.",
-    "fact_version": 3
-  },
-  {
     "slug": "bull-terrier",
     "name_en": "Bull Terrier",
     "name_he": "בול טרייר",
@@ -356,15 +324,25 @@
     "fact_version": 3
   },
   {
+    "slug": "maltese",
+    "name_en": "Maltese",
+    "name_he": "כלב מלטזי",
+    "images": [
+      "images/maltese/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 50,
+    "fact": "הגזע הובא לראשונה לישראל בשנת 1979 על ידי יאיר צברי, הגורים הובאו מחוות הגידול בדרום אפריקה והפכו לפופולריים מאוד משנות ה-80 ועד היום.",
+    "fact_version": 3
+  },
+  {
     "slug": "samoyed",
     "name_en": "Samoyed",
     "name_he": "סמוייד",
     "images": [
-      "images/samoyed/1.jpg",
-      "images/samoyed/2.jpg",
-      "images/samoyed/3.jpg"
+      "images/samoyed/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 50,
     "fact": "בעליהם התנהגו אליהם כאל בני בית, וחלקו איתם את מזונם וביתם, גורם שהשפיע מאוחר יותר על האופי הידידותי של הסמוייד, אך גם קיימים שבטים בסיביר שהיו מוציאים אותם למסעות ארוכים, כשמזונם היחיד היו חבריהם למסע שמתו מחולשה או מחלה.",
     "fact_version": 3
@@ -374,11 +352,9 @@
     "name_en": "Alaskan Malamute",
     "name_he": "אלסקן מלמוט",
     "images": [
-      "images/alaskan-malamute/1.jpg",
-      "images/alaskan-malamute/2.jpg",
-      "images/alaskan-malamute/3.jpg"
+      "images/alaskan-malamute/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 49,
     "fact": "הגזע הוא הגדול ביותר מבין הכלבים שמוצאם מהחוג הארקטי.",
     "fact_version": 3
@@ -400,11 +376,9 @@
     "name_en": "Shiba Inu",
     "name_he": "שיבה אינו",
     "images": [
-      "images/shiba-inu/1.jpg",
-      "images/shiba-inu/2.jpg",
-      "images/shiba-inu/3.jpg"
+      "images/shiba-inu/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 48,
     "fact": "לצורך הצלת הגזע, שכמעט נכחד, הוקמה אגודה לשימור וטיפוח הגזע, שקבעה ב-1934 את תקן הגזע הראשון.",
     "fact_version": 3
@@ -426,11 +400,9 @@
     "name_en": "Airedale Terrier",
     "name_he": "איירדייל טרייר",
     "images": [
-      "images/airedale-terrier/1.jpg",
-      "images/airedale-terrier/2.jpg",
-      "images/airedale-terrier/3.jpg"
+      "images/airedale-terrier/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 46,
     "fact": "שורשי הגזע מתחילים בכלב האוטרהאונד, גזע שכמעט נכחד.",
     "fact_version": 3
@@ -464,27 +436,11 @@
     "name_en": "Jack Russell Terrier",
     "name_he": "ג'ק ראסל טרייר",
     "images": [
-      "images/jack-russell-terrier/1.jpg",
-      "images/jack-russell-terrier/2.jpg",
-      "images/jack-russell-terrier/3.jpg"
+      "images/jack-russell-terrier/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 45,
     "fact": "הג'ק ראסל טרייר ידוע בתור כלב שאם תתנו לו אצבע, הוא ירצה את כל היד, לכן חשוב ביותר שבעלי הכלב יתבעו מנהיגות וילמדו אותו גבולות.",
-    "fact_version": 3
-  },
-  {
-    "slug": "dogo-argentino",
-    "name_en": "Dogo Argentino",
-    "name_he": "דוגו ארגנטינו",
-    "images": [
-      "images/dogo-argentino/1.jpg",
-      "images/dogo-argentino/2.jpg",
-      "images/dogo-argentino/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 44,
-    "fact": "האחים הדוקטורים למשפחת מרטינז יסדו את הגזע בשנת 1920. אחד מהאחים מרטינז שהיה גנטיקאי וצייד נלהב רצה כלב ציד אידיאלי ומושלם שיוכל להתמודד עם חזירי בר, פומה ויגוארים.",
     "fact_version": 3
   },
   {
@@ -500,17 +456,15 @@
     "fact_version": 3
   },
   {
-    "slug": "central-asian-shepherd-dog",
-    "name_en": "Central Asian Shepherd Dog",
-    "name_he": "כלב רועים אסייתי",
+    "slug": "dogo-argentino",
+    "name_en": "Dogo Argentino",
+    "name_he": "דוגו ארגנטינו",
     "images": [
-      "images/central-asian-shepherd-dog/1.jpg",
-      "images/central-asian-shepherd-dog/2.jpg",
-      "images/central-asian-shepherd-dog/3.jpg"
+      "images/dogo-argentino/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 44,
-    "fact": "כלב רועים מרכז אסיאתי, המכונה גם כלב רועים אסיאתי, הוא כלב רועים המשמש לשמירה על עדרים בעיקר מפני חיות טורפות כגון זאבים ודובים.",
+    "fact": "האחים הדוקטורים למשפחת מרטינז יסדו את הגזע בשנת 1920. אחד מהאחים מרטינז שהיה גנטיקאי וצייד נלהב רצה כלב ציד אידיאלי ומושלם שיוכל להתמודד עם חזירי בר, פומה ויגוארים.",
     "fact_version": 3
   },
   {
@@ -518,11 +472,9 @@
     "name_en": "Caucasian Shepherd Dog",
     "name_he": "רועה קווקזי",
     "images": [
-      "images/caucasian-shepherd-dog/1.jpg",
-      "images/caucasian-shepherd-dog/2.jpg",
-      "images/caucasian-shepherd-dog/3.jpg"
+      "images/caucasian-shepherd-dog/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 44,
     "fact": "גודל: זהו זן כלב הרועים הגדול ביותר.",
     "fact_version": 3
@@ -540,18 +492,6 @@
     "fact_version": 3
   },
   {
-    "slug": "borzoi",
-    "name_en": "Borzoi",
-    "name_he": "בורזוי",
-    "images": [
-      "images/borzoi/1.jpg"
-    ],
-    "image_count": 1,
-    "sitelinks": 43,
-    "fact": "הבורזוי הוא כלב מגזע עתיק יומין שהופיע כבר במאה ה-11. הוא התגלה ככלב ציד יעיל ביותר והאצולה הרוסית הוקירה אותו על כך.",
-    "fact_version": 3
-  },
-  {
     "slug": "bloodhound",
     "name_en": "bloodhound",
     "name_he": "כלב דם",
@@ -564,15 +504,37 @@
     "fact_version": 3
   },
   {
+    "slug": "borzoi",
+    "name_en": "Borzoi",
+    "name_he": "בורזוי",
+    "images": [
+      "images/borzoi/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 43,
+    "fact": "הבורזוי הוא כלב מגזע עתיק יומין שהופיע כבר במאה ה-11. הוא התגלה ככלב ציד יעיל ביותר והאצולה הרוסית הוקירה אותו על כך.",
+    "fact_version": 3
+  },
+  {
+    "slug": "central-asian-shepherd-dog",
+    "name_en": "Central Asian Shepherd Dog",
+    "name_he": "כלב רועים אסייתי",
+    "images": [
+      "images/central-asian-shepherd-dog/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 43,
+    "fact": "כלב רועים מרכז אסיאתי, המכונה גם כלב רועים אסיאתי, הוא כלב רועים המשמש לשמירה על עדרים בעיקר מפני חיות טורפות כגון זאבים ודובים.",
+    "fact_version": 3
+  },
+  {
     "slug": "bullmastiff",
     "name_en": "Bullmastiff",
     "name_he": "בול מסטיף",
     "images": [
-      "images/bullmastiff/1.jpg",
-      "images/bullmastiff/2.jpg",
-      "images/bullmastiff/3.jpg"
+      "images/bullmastiff/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 43,
     "fact": "מקורו של גזע זה אינו ברור, אך הדעה הרווחת היא, שהוא נוצר מהכלאה בין בולדוג אנגלי למסטיף אנגלי.",
     "fact_version": 3
@@ -582,25 +544,11 @@
     "name_en": "English Setter",
     "name_he": "סטר אנגלי",
     "images": [
-      "images/english-setter/1.jpg",
-      "images/english-setter/2.jpg",
-      "images/english-setter/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 43,
-    "fact": "גזע זה הוא כלב ציד אשר שימש לאיתור ציד על ידי חוש הריח.",
-    "fact_version": 3
-  },
-  {
-    "slug": "bernese-mountain-dog",
-    "name_en": "Bernese Mountain Dog",
-    "name_he": "ברנר זננהונד",
-    "images": [
-      "images/bernese-mountain-dog/1.jpg"
+      "images/english-setter/1.jpg"
     ],
     "image_count": 1,
-    "sitelinks": 42,
-    "fact": "בשנות 1900 המוקדמות, מגדלים הציגו כמה פרטים של הכלבים גדולים בתצוגות בברן, ובשנת 1907 מגדלים ספורים מאזור בורגדורף ייסדו את מועדון הגזע הראשון, \"Schweizerische Dürrbach-Klub\" וכתב העת הראשון Standard שהגדיר הכלבים כגזע נפרד.",
+    "sitelinks": 43,
+    "fact": "גזע זה הוא כלב ציד אשר שימש לאיתור ציד על ידי חוש הריח.",
     "fact_version": 3
   },
   {
@@ -616,15 +564,25 @@
     "fact_version": 3
   },
   {
+    "slug": "bernese-mountain-dog",
+    "name_en": "Bernese Mountain Dog",
+    "name_he": "ברנר זננהונד",
+    "images": [
+      "images/bernese-mountain-dog/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 42,
+    "fact": "בשנות 1900 המוקדמות, מגדלים הציגו כמה פרטים של הכלבים גדולים בתצוגות בברן, ובשנת 1907 מגדלים ספורים מאזור בורגדורף ייסדו את מועדון הגזע הראשון, \"Schweizerische Dürrbach-Klub\" וכתב העת הראשון Standard שהגדיר הכלבים כגזע נפרד.",
+    "fact_version": 3
+  },
+  {
     "slug": "cane-corso",
     "name_en": "Cane Corso",
     "name_he": "קאנה קורסו",
     "images": [
-      "images/cane-corso/1.jpg",
-      "images/cane-corso/2.jpg",
-      "images/cane-corso/3.jpg"
+      "images/cane-corso/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 42,
     "fact": "ממצאים מהתקופה חושפים כלב דומה ביותר לקאנה קורסו של ימינו, שבצורתו לא ממש השתנה במשך כ-2,000 שנה.",
     "fact_version": 3
@@ -634,41 +592,11 @@
     "name_en": "Saluki",
     "name_he": "סלוקי",
     "images": [
-      "images/saluki/1.jpg",
-      "images/saluki/2.jpg",
-      "images/saluki/3.jpg"
+      "images/saluki/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 42,
     "fact": "סלוקי הוא אחד מגזעי הכלבים המבויתים העתיקים ביותר.",
-    "fact_version": 3
-  },
-  {
-    "slug": "american-pit-bull-terrier",
-    "name_en": "American Pit Bull Terrier",
-    "name_he": "אמריקן פיטבול טרייר",
-    "images": [
-      "images/american-pit-bull-terrier/1.jpg",
-      "images/american-pit-bull-terrier/2.jpg",
-      "images/american-pit-bull-terrier/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 41,
-    "fact": "בשנת 2004 נחקק בישראל חוק להסדרת הפיקוח על כלבים, שקובע שהאמריקן פיטבול טרייר הוא כלב מסוכן, והחיל שורת הגבלות על בעליו, בהן: חובת סירוס ועיקור ואיסור סחר בין אנשים (למעט אגודות כגון צער בעלי חיים).",
-    "fact_version": 3
-  },
-  {
-    "slug": "cairn-terrier",
-    "name_en": "Cairn Terrier",
-    "name_he": "קאירן טרייר",
-    "images": [
-      "images/cairn-terrier/1.jpg",
-      "images/cairn-terrier/2.jpg",
-      "images/cairn-terrier/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 41,
-    "fact": "הקאירן טרייר הוא כלב היפואלרגני, מה שהופך אותו למתאים במיוחד לאנשים עם אסתמה או אלרגיה לכלבים.",
     "fact_version": 3
   },
   {
@@ -684,15 +612,27 @@
     "fact_version": 3
   },
   {
-    "slug": "cavalier-king-charles-spaniel",
-    "name_en": "Cavalier King Charles Spaniel",
-    "name_he": "קבליר קינג צ'ארלס ספנייל",
+    "slug": "american-pit-bull-terrier",
+    "name_en": "American Pit Bull Terrier",
+    "name_he": "אמריקן פיטבול טרייר",
     "images": [
-      "images/cavalier-king-charles-spaniel/1.jpg"
+      "images/american-pit-bull-terrier/1.jpg"
     ],
     "image_count": 1,
     "sitelinks": 41,
-    "fact": "היצור החדש שהתקבל היה מוצק ובעל לסת ארוכה יותר והוא הוכר באופן רשמי לראשונה באנגליה בשנת 1945.",
+    "fact": "בשנת 2004 נחקק בישראל חוק להסדרת הפיקוח על כלבים, שקובע שהאמריקן פיטבול טרייר הוא כלב מסוכן, והחיל שורת הגבלות על בעליו, בהן: חובת סירוס ועיקור ואיסור סחר בין אנשים (למעט אגודות כגון צער בעלי חיים).",
+    "fact_version": 3
+  },
+  {
+    "slug": "cairn-terrier",
+    "name_en": "Cairn Terrier",
+    "name_he": "קאירן טרייר",
+    "images": [
+      "images/cairn-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 41,
+    "fact": "הקאירן טרייר הוא כלב היפואלרגני, מה שהופך אותו למתאים במיוחד לאנשים עם אסתמה או אלרגיה לכלבים.",
     "fact_version": 3
   },
   {
@@ -700,11 +640,9 @@
     "name_en": "Irish Setter",
     "name_he": "סטר אירי",
     "images": [
-      "images/irish-setter/1.jpg",
-      "images/irish-setter/2.jpg",
-      "images/irish-setter/3.jpg"
+      "images/irish-setter/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 41,
     "fact": "גזע זה הוא כלב ציד אשר שימש לאיתור ציד על ידי חוש הריח.",
     "fact_version": 3
@@ -714,11 +652,9 @@
     "name_en": "Shetland Sheepdog",
     "name_he": "כלב רועים שלטי",
     "images": [
-      "images/shetland-sheepdog/1.jpg",
-      "images/shetland-sheepdog/2.jpg",
-      "images/shetland-sheepdog/3.jpg"
+      "images/shetland-sheepdog/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 41,
     "fact": "בישראל קיימים מגדלים ספורים של הגזע, ויש בה רק כמה עשרות כלבים מגזע זה, כאשר הסייבל הוא הצבע הפופולרי ביותר.",
     "fact_version": 3
@@ -728,11 +664,9 @@
     "name_en": "Bichon Frisé",
     "name_he": "בישון פריזה",
     "images": [
-      "images/bichon-frise/1.jpg",
-      "images/bichon-frise/2.jpg",
-      "images/bichon-frise/3.jpg"
+      "images/bichon-frise/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 40,
     "fact": "בעייתו הנפוצה ביותר של הבישון פריזה, מבחינה בריאותית, היא עיניים דומעות.",
     "fact_version": 3
@@ -742,27 +676,23 @@
     "name_en": "American Staffordshire Terrier",
     "name_he": "אמסטף",
     "images": [
-      "images/american-staffordshire-terrier/1.jpg",
-      "images/american-staffordshire-terrier/2.jpg",
-      "images/american-staffordshire-terrier/3.jpg"
+      "images/american-staffordshire-terrier/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 40,
     "fact": "בעקבות כך, נחקק בכנסת בשנת 2002 חוק להסדרת הפיקוח על כלבים, שקובע שהאמסטף ביחד עם 7 גזעי כלבים נוספים, הוא כלב מסוכן, שחלה שורה של הגבלות על החזקתו בישראל, ביניהם איסור לייבאו, להרבותו, וכן למוכרו או למוסרו לזולת.",
     "fact_version": 3
   },
   {
-    "slug": "komondor",
-    "name_en": "Komondor",
-    "name_he": "קומונדור",
+    "slug": "cavalier-king-charles-spaniel",
+    "name_en": "Cavalier King Charles Spaniel",
+    "name_he": "קבליר קינג צ'ארלס ספנייל",
     "images": [
-      "images/komondor/1.jpg",
-      "images/komondor/2.jpg",
-      "images/komondor/3.jpg"
+      "images/cavalier-king-charles-spaniel/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 40,
-    "fact": "ב-1920 הכלב הוצג לראשונה בתערוכות ובעקבות זאת הוצאו פריטים מהונגריה למדינות אירופאיות אחרות ולארצות הברית.",
+    "fact": "היצור החדש שהתקבל היה מוצק ובעל לסת ארוכה יותר והוא הוכר באופן רשמי לראשונה באנגליה בשנת 1945.",
     "fact_version": 3
   },
   {
@@ -770,25 +700,23 @@
     "name_en": "Puli",
     "name_he": "פולי",
     "images": [
-      "images/puli/1.jpg",
-      "images/puli/2.jpg",
-      "images/puli/3.jpg"
+      "images/puli/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 40,
     "fact": "הפולי פופולרי מאוד בארץ מוצאו והודות למראהו המיוחד - גם בעולם.",
     "fact_version": 3
   },
   {
-    "slug": "scottish-terrier",
-    "name_en": "Scottish Terrier",
-    "name_he": "סקוטיש טרייר",
+    "slug": "komondor",
+    "name_en": "Komondor",
+    "name_he": "קומונדור",
     "images": [
-      "images/scottish-terrier/1.jpg"
+      "images/komondor/1.jpg"
     ],
     "image_count": 1,
     "sitelinks": 40,
-    "fact": "הנשיא ה-32 של ארצות הברית, פרנקלין דלאנו רוזוולט נהג לתור בעולם עם כלבו הסקוטי פאלא, אשר דמותו אף הונצחה יחד עם פסלו של הנשיא בוושינגטון.",
+    "fact": "ב-1920 הכלב הוצג לראשונה בתערוכות ובעקבות זאת הוצאו פריטים מהונגריה למדינות אירופאיות אחרות ולארצות הברית.",
     "fact_version": 3
   },
   {
@@ -796,53 +724,11 @@
     "name_en": "English Cocker Spaniel",
     "name_he": "קוקר ספניאל אנגלי",
     "images": [
-      "images/english-cocker-spaniel/1.jpg",
-      "images/english-cocker-spaniel/2.jpg",
-      "images/english-cocker-spaniel/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 40,
-    "fact": "",
-    "fact_version": 3
-  },
-  {
-    "slug": "belgian-shepherd",
-    "name_en": "Belgian Shepherd",
-    "name_he": "רועה בלגי",
-    "images": [
-      "images/belgian-shepherd/1.jpg",
-      "images/belgian-shepherd/2.jpg",
-      "images/belgian-shepherd/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 39,
-    "fact": "רועים בלגים ראשונים יובאו לישראל בתחילת שנות ה-60. עד לקראת סוף שנות ה-70 של המאה ה-20 גודלו בישראל רק רועים בלגים מזן גרוננדל, וזה היה הזן הנפוץ ביותר עד לסוף המאה שעברה.",
-    "fact_version": 3
-  },
-  {
-    "slug": "azawakh",
-    "name_en": "Azawakh",
-    "name_he": "אזוואק",
-    "images": [
-      "images/azawakh/1.jpg",
-      "images/azawakh/2.jpg",
-      "images/azawakh/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 39,
-    "fact": "כמו כלבי רוח אוריאנטלים נוספים: האפגני, הסלוקי והסלוגי, הוא בעל מבנה קצר יחסית ולמעשה זהו הכלב היחיד שאמור להיות יותר גבוה מארוך וצלליתו בהתאם כשל מלבן עומד.",
-    "fact_version": 3
-  },
-  {
-    "slug": "boston-terrier",
-    "name_en": "Boston Terrier",
-    "name_he": "בוסטון טרייר",
-    "images": [
-      "images/boston-terrier/1.jpg"
+      "images/english-cocker-spaniel/1.jpg"
     ],
     "image_count": 1,
-    "sitelinks": 39,
-    "fact": "בוסטון טרייר הוא גזע כלבים שמקורו בארצות הברית ובכך מהווה את אחד הגזעים היחידים שפותחו בארצות הברית.",
+    "sitelinks": 40,
+    "fact": "",
     "fact_version": 3
   },
   {
@@ -858,17 +744,39 @@
     "fact_version": 3
   },
   {
-    "slug": "irish-terrier",
-    "name_en": "Irish Terrier",
-    "name_he": "טרייר אירי",
+    "slug": "belgian-shepherd",
+    "name_en": "Belgian Shepherd",
+    "name_he": "רועה בלגי",
     "images": [
-      "images/irish-terrier/1.jpg",
-      "images/irish-terrier/2.jpg",
-      "images/irish-terrier/3.jpg"
+      "images/belgian-shepherd/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 39,
-    "fact": "הטרייר האירי הוכלא באירלנד בסוף המאה ה-19. תקן הגזע נקבע לראשונה ב-1879 באנגליה ואומץ אחר כך בארצות הברית ובארצות אחרות (קיימים הבדלים קלים בין התקנים בארצות שונות).",
+    "fact": "רועים בלגים ראשונים יובאו לישראל בתחילת שנות ה-60. עד לקראת סוף שנות ה-70 של המאה ה-20 גודלו בישראל רק רועים בלגים מזן גרוננדל, וזה היה הזן הנפוץ ביותר עד לסוף המאה שעברה.",
+    "fact_version": 3
+  },
+  {
+    "slug": "boston-terrier",
+    "name_en": "Boston Terrier",
+    "name_he": "בוסטון טרייר",
+    "images": [
+      "images/boston-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 39,
+    "fact": "בוסטון טרייר הוא גזע כלבים שמקורו בארצות הברית ובכך מהווה את אחד הגזעים היחידים שפותחו בארצות הברית.",
+    "fact_version": 3
+  },
+  {
+    "slug": "azawakh",
+    "name_en": "Azawakh",
+    "name_he": "אזוואק",
+    "images": [
+      "images/azawakh/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 39,
+    "fact": "כמו כלבי רוח אוריאנטלים נוספים: האפגני, הסלוקי והסלוגי, הוא בעל מבנה קצר יחסית ולמעשה זהו הכלב היחיד שאמור להיות יותר גבוה מארוך וצלליתו בהתאם כשל מלבן עומד.",
     "fact_version": 3
   },
   {
@@ -888,11 +796,9 @@
     "name_en": "English Mastiff",
     "name_he": "מסטיף אנגלי",
     "images": [
-      "images/english-mastiff/1.jpg",
-      "images/english-mastiff/2.jpg",
-      "images/english-mastiff/3.jpg"
+      "images/english-mastiff/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 39,
     "fact": "הוא ימקם את עצמו בין בעליו לבין אדם לא מוכר ללא היסוס, ובשל כך נחשב לאחד מכלבי השמירה הטובים ביותר, שאינם נרתעים מבני אדם.",
     "fact_version": 3
@@ -902,13 +808,23 @@
     "name_en": "Miniature Pinscher",
     "name_he": "פינצ'ר ננסי",
     "images": [
-      "images/miniature-pinscher/1.jpg",
-      "images/miniature-pinscher/2.jpg",
-      "images/miniature-pinscher/3.jpg"
+      "images/miniature-pinscher/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 39,
     "fact": "בשנת 1929 הוכר הגזע בהתאחדות הכלבים האמריקנית ומאז הפך לפופולרי בעולם כולו.",
+    "fact_version": 3
+  },
+  {
+    "slug": "scottish-terrier",
+    "name_en": "Scottish Terrier",
+    "name_he": "סקוטיש טרייר",
+    "images": [
+      "images/scottish-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 39,
+    "fact": "הנשיא ה-32 של ארצות הברית, פרנקלין דלאנו רוזוולט נהג לתור בעולם עם כלבו הסקוטי פאלא, אשר דמותו אף הונצחה יחד עם פסלו של הנשיא בוושינגטון.",
     "fact_version": 3
   },
   {
@@ -916,13 +832,23 @@
     "name_en": "Pyrenean Mountain Dog",
     "name_he": "כלב הרים פירנאי",
     "images": [
-      "images/pyrenean-mountain-dog/1.jpg",
-      "images/pyrenean-mountain-dog/2.jpg",
-      "images/pyrenean-mountain-dog/3.jpg"
+      "images/pyrenean-mountain-dog/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 38,
     "fact": "ב- 1923 נוסד בעיירה \"טארבס\" בפירנאים הצרפתים, מועדון כלבי ההרים הפירנאים הראשון, וב-1927, פורסם לראשונה התקן לגזע, שממנו נובעים התקנים המקובלים בעולם, בשינויים קלים, עד היום.",
+    "fact_version": 3
+  },
+  {
+    "slug": "irish-terrier",
+    "name_en": "Irish Terrier",
+    "name_he": "טרייר אירי",
+    "images": [
+      "images/irish-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 38,
+    "fact": "הטרייר האירי הוכלא באירלנד בסוף המאה ה-19. תקן הגזע נקבע לראשונה ב-1879 באנגליה ואומץ אחר כך בארצות הברית ובארצות אחרות (קיימים הבדלים קלים בין התקנים בארצות שונות).",
     "fact_version": 3
   },
   {
@@ -930,11 +856,9 @@
     "name_en": "Whippet",
     "name_he": "ויפט",
     "images": [
-      "images/whippet/1.jpg",
-      "images/whippet/2.jpg",
-      "images/whippet/3.jpg"
+      "images/whippet/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 38,
     "fact": "במהלך המאה ה-18 הפך הגזע לפופולרי ביותר בקרב אוהבי מרוצי כלבים.",
     "fact_version": 3
@@ -944,13 +868,23 @@
     "name_en": "Fox Terrier",
     "name_he": "פוקס טרייר",
     "images": [
-      "images/fox-terrier/1.jpg",
-      "images/fox-terrier/2.jpg",
-      "images/fox-terrier/3.jpg"
+      "images/fox-terrier/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 38,
     "fact": "מוצאו של הפוקס טרייר הוא בבריטניה, במאה ה-17. קיימת הסברה כי נעשה שימוש בהכלאות של האונדים קטנים כגון תחש, ביגל ופוקס האונד ביחד עם טריירים מסומרי שיער כדי ליצור את הפוקס טרייר מסומר השיער.",
+    "fact_version": 3
+  },
+  {
+    "slug": "neapolitan-mastiff",
+    "name_en": "Neapolitan Mastiff",
+    "name_he": "מסטינו נפוליטנו",
+    "images": [
+      "images/neapolitan-mastiff/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 37,
+    "fact": "במאה ה-18 הפך לכלב השמירה והתקיפה של המאפיה הנפוליטנית (\"הקאמורה\"), והיא שהעניקה לכלב את שמו.",
     "fact_version": 3
   },
   {
@@ -966,29 +900,13 @@
     "fact_version": 3
   },
   {
-    "slug": "neapolitan-mastiff",
-    "name_en": "Neapolitan Mastiff",
-    "name_he": "מסטינו נפוליטנו",
-    "images": [
-      "images/neapolitan-mastiff/1.jpg",
-      "images/neapolitan-mastiff/2.jpg",
-      "images/neapolitan-mastiff/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 37,
-    "fact": "במאה ה-18 הפך לכלב השמירה והתקיפה של המאפיה הנפוליטנית (\"הקאמורה\"), והיא שהעניקה לכלב את שמו.",
-    "fact_version": 3
-  },
-  {
     "slug": "vizsla",
     "name_en": "Vizsla",
     "name_he": "ויסלה",
     "images": [
-      "images/vizsla/1.jpg",
-      "images/vizsla/2.jpg",
-      "images/vizsla/3.jpg"
+      "images/vizsla/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 37,
     "fact": "בשנת 54׳ הוקם מועדון הגזע הראשון בארצות הברית ובשנת 1960 הוא הוכר כמועדון הגזע הרשמי.",
     "fact_version": 3
@@ -998,11 +916,9 @@
     "name_en": "Border Terrier",
     "name_he": "בורדר טרייר",
     "images": [
-      "images/border-terrier/1.jpg",
-      "images/border-terrier/2.jpg",
-      "images/border-terrier/3.jpg"
+      "images/border-terrier/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 37,
     "fact": "",
     "fact_version": 3
@@ -1024,11 +940,9 @@
     "name_en": "Bergamasco Shepherd",
     "name_he": "רועה ברגמסקו",
     "images": [
-      "images/bergamasco-shepherd/1.jpg",
-      "images/bergamasco-shepherd/2.jpg",
-      "images/bergamasco-shepherd/3.jpg"
+      "images/bergamasco-shepherd/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 36,
     "fact": "נראה כי סקר הבריאות היחיד היה סקר UK Kennel Club משנת 2004, בו היה גודל מדגם של 0 כלבים שנפטרו ו-10 כלבים חיים, מעטים מדי מכדי להסיק מסקנות כלשהן.",
     "fact_version": 3
@@ -1038,11 +952,9 @@
     "name_en": "Gordon Setter",
     "name_he": "גורדון סטר",
     "images": [
-      "images/gordon-setter/1.jpg",
-      "images/gordon-setter/2.jpg",
-      "images/gordon-setter/3.jpg"
+      "images/gordon-setter/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 36,
     "fact": "גזע זה הוא כלב ציד אשר שימש לאיתור ציד על ידי חוש הריח.",
     "fact_version": 3
@@ -1052,11 +964,9 @@
     "name_en": "Canaan Dog",
     "name_he": "כלב כנעני",
     "images": [
-      "images/canaan-dog/1.jpg",
-      "images/canaan-dog/2.jpg",
-      "images/canaan-dog/3.jpg"
+      "images/canaan-dog/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 36,
     "fact": "הכי ישראלי: 12 עובדות על הכלב הכנעני, באתר ynet, 19 באפריל 2018.",
     "fact_version": 3
@@ -1066,13 +976,23 @@
     "name_en": "Rhodesian Ridgeback",
     "name_he": "רידג'בק רודזי",
     "images": [
-      "images/rhodesian-ridgeback/1.jpg",
-      "images/rhodesian-ridgeback/2.jpg",
-      "images/rhodesian-ridgeback/3.jpg"
+      "images/rhodesian-ridgeback/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 36,
     "fact": "הוא כלב שפותח על ידי מתיישבים אירופיים שחיו ברודזיה במאה ה-18, וייעודו היה ציד אריות, הרידג'בק פותח מעירוב גזעים, שכללו בין השאר גזע מקומי, טרייר אירי, פוינטר, קולי, בולדוג, גרייהאונד, איירדייל טרייר, וכנראה שגם דני ענק.",
+    "fact_version": 3
+  },
+  {
+    "slug": "staffordshire-bull-terrier",
+    "name_en": "Staffordshire Bull Terrier",
+    "name_he": "סטאפורדשייר בול טרייר",
+    "images": [
+      "images/staffordshire-bull-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 36,
+    "fact": "",
     "fact_version": 3
   },
   {
@@ -1088,17 +1008,15 @@
     "fact_version": 3
   },
   {
-    "slug": "staffordshire-bull-terrier",
-    "name_en": "Staffordshire Bull Terrier",
-    "name_he": "סטאפורדשייר בול טרייר",
+    "slug": "beauceron",
+    "name_en": "Beauceron",
+    "name_he": "בוסרון",
     "images": [
-      "images/staffordshire-bull-terrier/1.jpg",
-      "images/staffordshire-bull-terrier/2.jpg",
-      "images/staffordshire-bull-terrier/3.jpg"
+      "images/beauceron/1.jpg"
     ],
-    "image_count": 3,
-    "sitelinks": 36,
-    "fact": "",
+    "image_count": 1,
+    "sitelinks": 35,
+    "fact": "ב-2008, כלב הבוסרון הופיע לראשונה בתערוכת הכלבים של מועדון המלונות של ווסטמינסטר.",
     "fact_version": 3
   },
   {
@@ -1126,27 +1044,13 @@
     "fact_version": 3
   },
   {
-    "slug": "beauceron",
-    "name_en": "Beauceron",
-    "name_he": "בוסרון",
-    "images": [
-      "images/beauceron/1.jpg"
-    ],
-    "image_count": 1,
-    "sitelinks": 35,
-    "fact": "ב-2008, כלב הבוסרון הופיע לראשונה בתערוכת הכלבים של מועדון המלונות של ווסטמינסטר.",
-    "fact_version": 3
-  },
-  {
     "slug": "weimaraner",
     "name_en": "Weimaraner",
     "name_he": "ויימרנר",
     "images": [
-      "images/weimaraner/1.jpg",
-      "images/weimaraner/2.jpg",
-      "images/weimaraner/3.jpg"
+      "images/weimaraner/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 35,
     "fact": "הגזע פותח בתחילת המאה ה-19 בוויימאר אשר בגרמניה, והוא קרוב לפוינטר הגרמני קצר השיער.",
     "fact_version": 3
@@ -1156,25 +1060,11 @@
     "name_en": "American Bulldog",
     "name_he": "בולדוג אמריקאי",
     "images": [
-      "images/american-bulldog/1.jpg",
-      "images/american-bulldog/2.jpg",
-      "images/american-bulldog/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 35,
-    "fact": "",
-    "fact_version": 3
-  },
-  {
-    "slug": "tibetan-terrier",
-    "name_en": "Tibetan Terrier",
-    "name_he": "טרייר טיבטי",
-    "images": [
-      "images/tibetan-terrier/1.jpg"
+      "images/american-bulldog/1.jpg"
     ],
     "image_count": 1,
-    "sitelinks": 34,
-    "fact": "ד\"ר אגנס גרייג מאנגליה הביא את הטרייר הטיבטי הראשון לאירופה בשנת 1922, גורה לבנה בשם \"בונטי\", ולאחר שהשיגה טרייר טיבטי זכר שלו קראה \"רג'ה\", היא הכינה להם מלונה והתחילה להרבות אותם.",
+    "sitelinks": 35,
+    "fact": "",
     "fact_version": 3
   },
   {
@@ -1194,11 +1084,9 @@
     "name_en": "Italian Greyhound",
     "name_he": "גרייהאונד איטלקי",
     "images": [
-      "images/italian-greyhound/1.jpg",
-      "images/italian-greyhound/2.jpg",
-      "images/italian-greyhound/3.jpg"
+      "images/italian-greyhound/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 34,
     "fact": "לאנגליה הוא הגיע בתחילת המאה ה-17 ולארצות הברית רק במאה ה-19.",
     "fact_version": 3
@@ -1208,11 +1096,9 @@
     "name_en": "Bolognese",
     "name_he": "בולונז",
     "images": [
-      "images/bolognese/1.jpg",
-      "images/bolognese/2.jpg",
-      "images/bolognese/3.jpg"
+      "images/bolognese/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 34,
     "fact": "",
     "fact_version": 3
@@ -1222,27 +1108,11 @@
     "name_en": "Australian Kelpie",
     "name_he": "קלפי אוסטרלי",
     "images": [
-      "images/australian-kelpie/1.jpg",
-      "images/australian-kelpie/2.jpg",
-      "images/australian-kelpie/3.jpg"
+      "images/australian-kelpie/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 33,
     "fact": "זהו גזע שמוצאו באוסטרליה, משם יוצא לרחבי העולם ככלב רועים מוצלח.",
-    "fact_version": 3
-  },
-  {
-    "slug": "dogue-de-bordeaux",
-    "name_en": "Dogue de Bordeaux",
-    "name_he": "דוג דה בורדו",
-    "images": [
-      "images/dogue-de-bordeaux/1.jpg",
-      "images/dogue-de-bordeaux/2.jpg",
-      "images/dogue-de-bordeaux/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 33,
-    "fact": "דרגה וE היא המצב החמור ביותר, שבו בדרך כלל נאלצים להמית את הכלב כדי לשים קץ לסבלו.",
     "fact_version": 3
   },
   {
@@ -1250,13 +1120,35 @@
     "name_en": "Abruzzo-Maremma Sheepdog",
     "name_he": "מרמנו",
     "images": [
-      "images/abruzzo-maremma-sheepdog/1.jpg",
-      "images/abruzzo-maremma-sheepdog/2.jpg",
-      "images/abruzzo-maremma-sheepdog/3.jpg"
+      "images/abruzzo-maremma-sheepdog/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 33,
     "fact": "המרמנו הוא תוצר של איחוד שני גזעי כלבים - מרמנו ואברוצו - לגזע אחד ב-1958. עד 1958 פסטור מרמנו, או כלב הרועים של המרמה, והפסטור אברוזה, או כלב הרועים של האברוצי, נחשבו כגזעים נפרדים.",
+    "fact_version": 3
+  },
+  {
+    "slug": "dogue-de-bordeaux",
+    "name_en": "Dogue de Bordeaux",
+    "name_he": "דוג דה בורדו",
+    "images": [
+      "images/dogue-de-bordeaux/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 33,
+    "fact": "דרגה וE היא המצב החמור ביותר, שבו בדרך כלל נאלצים להמית את הכלב כדי לשים קץ לסבלו.",
+    "fact_version": 3
+  },
+  {
+    "slug": "tibetan-terrier",
+    "name_en": "Tibetan Terrier",
+    "name_he": "טרייר טיבטי",
+    "images": [
+      "images/tibetan-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 33,
+    "fact": "ד\"ר אגנס גרייג מאנגליה הביא את הטרייר הטיבטי הראשון לאירופה בשנת 1922, גורה לבנה בשם \"בונטי\", ולאחר שהשיגה טרייר טיבטי זכר שלו קראה \"רג'ה\", היא הכינה להם מלונה והתחילה להרבות אותם.",
     "fact_version": 3
   },
   {
@@ -1264,11 +1156,9 @@
     "name_en": "Belgian Malinois",
     "name_he": "רועה בלגי (מלינואה)",
     "images": [
-      "images/belgian-malinois/1.jpg",
-      "images/belgian-malinois/2.jpg",
-      "images/belgian-malinois/3.jpg"
+      "images/belgian-malinois/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 33,
     "fact": "הם ידועים כקלים ביותר לאימון, בעקבות התמריצים הניתנים להם כפרסים.",
     "fact_version": 3
@@ -1278,27 +1168,11 @@
     "name_en": "New Guinea singing dog",
     "name_he": "הכלבים השרים מגינאה החדשה",
     "images": [
-      "images/new-guinea-singing-dog/1.jpg",
-      "images/new-guinea-singing-dog/2.jpg",
-      "images/new-guinea-singing-dog/3.jpg"
+      "images/new-guinea-singing-dog/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 33,
     "fact": "",
-    "fact_version": 3
-  },
-  {
-    "slug": "aidi",
-    "name_en": "Aidi",
-    "name_he": "אידי",
-    "images": [
-      "images/aidi/1.jpg",
-      "images/aidi/2.jpg",
-      "images/aidi/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 32,
-    "fact": "האידיים נמרצים מאוד ובעלי יכולת הגנה טובה ביותר, ובדרך כלל הם כלבי שמירה יוצאים מהכלל.",
     "fact_version": 3
   },
   {
@@ -1306,13 +1180,23 @@
     "name_en": "White Swiss Shepherd",
     "name_he": "רועה שווייצרי לבן",
     "images": [
-      "images/white-swiss-shepherd/1.jpg",
-      "images/white-swiss-shepherd/2.jpg",
-      "images/white-swiss-shepherd/3.jpg"
+      "images/white-swiss-shepherd/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 32,
     "fact": "הגזע ברגר בלאן סוויס נגזר מכלבים מסוג זה שיובאו מצפון אמריקה לשווייץ מתחילת שנות ה-70. הראשון שבהם היה כלב אמריקאי בשם לובו, שנולד ב-5 במרץ 1966; כלבים אחרים יובאו מקנדה ומארצות הברית.",
+    "fact_version": 3
+  },
+  {
+    "slug": "aidi",
+    "name_en": "Aidi",
+    "name_he": "אידי",
+    "images": [
+      "images/aidi/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 32,
+    "fact": "האידיים נמרצים מאוד ובעלי יכולת הגנה טובה ביותר, ובדרך כלל הם כלבי שמירה יוצאים מהכלל.",
     "fact_version": 3
   },
   {
@@ -1320,11 +1204,9 @@
     "name_en": "Japanese Spitz",
     "name_he": "שפיץ יפני",
     "images": [
-      "images/japanese-spitz/1.jpg",
-      "images/japanese-spitz/2.jpg",
-      "images/japanese-spitz/3.jpg"
+      "images/japanese-spitz/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 32,
     "fact": "הם הופיעו במקורות לראשונה בסוף שנות ה-40, אולם, במקור התפתחו מגזע השפיץ הגרמני הגדול, והופיעו כבר בתחילת שנות ה-20, אז שימשו בעיקר ככלבי מזחלות.",
     "fact_version": 3
@@ -1346,11 +1228,9 @@
     "name_en": "Rough Collie",
     "name_he": "קולי גס-שיער",
     "images": [
-      "images/rough-collie/1.jpg",
-      "images/rough-collie/2.jpg",
-      "images/rough-collie/3.jpg"
+      "images/rough-collie/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 31,
     "fact": "רועה אנגלי הוא צאצא של קולי גס-שיער שפותח במהלך המאה ה-17.",
     "fact_version": 3
@@ -1360,11 +1240,9 @@
     "name_en": "Pumi",
     "name_he": "פומי",
     "images": [
-      "images/pumi/1.jpg",
-      "images/pumi/2.jpg",
-      "images/pumi/3.jpg"
+      "images/pumi/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 31,
     "fact": "פומי הוא כלב רועים הונגרי, ששימש בעבר לצורך שמירה על צאן במרעה.",
     "fact_version": 3
@@ -1398,11 +1276,9 @@
     "name_en": "Saarloos wolfdog",
     "name_he": "כלב-זאב סאארלוס",
     "images": [
-      "images/saarloos-wolfdog/1.jpg",
-      "images/saarloos-wolfdog/2.jpg",
-      "images/saarloos-wolfdog/3.jpg"
+      "images/saarloos-wolfdog/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 30,
     "fact": "הגזע הוכר לראשונה בשנת 1975 על-ידי מועדון הכלבים ההולנדי וכדי לכבד את יוצרו הוא נקרא \"Saarlooswolfdog\".",
     "fact_version": 3
@@ -1412,11 +1288,9 @@
     "name_en": "German Spitz",
     "name_he": "שפיץ גרמני",
     "images": [
-      "images/german-spitz/1.jpg",
-      "images/german-spitz/2.jpg",
-      "images/german-spitz/3.jpg"
+      "images/german-spitz/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 30,
     "fact": "",
     "fact_version": 3
@@ -1426,25 +1300,23 @@
     "name_en": "Field Spaniel",
     "name_he": "ספניאל שדה",
     "images": [
-      "images/field-spaniel/1.jpg",
-      "images/field-spaniel/2.jpg",
-      "images/field-spaniel/3.jpg"
+      "images/field-spaniel/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 29,
     "fact": "בשנת 2009, נרשמו 51 כלבים בלבד במועדון הכלבני הבריטי, וגזע זה נמצא במגמת ירידה מתמשכת מאז שנת 2000. ספניאל השדה הוא בעל המספר הנמוך ביותר של רישומים מדי שנה, כאשר ספניאל סאסקס נמצא קרוב אחריו עם 60 רישומים בלבד בשנת 2009. לשם…",
     "fact_version": 3
   },
   {
-    "slug": "american-hairless-terrier",
-    "name_en": "American Hairless Terrier",
-    "name_he": "טרייר אמריקאי חסר שיער",
+    "slug": "spanish-mastiff",
+    "name_en": "Spanish Mastiff",
+    "name_he": "מסטיף ספרדי",
     "images": [
-      "images/american-hairless-terrier/1.jpg"
+      "images/spanish-mastiff/1.jpg"
     ],
     "image_count": 1,
     "sitelinks": 29,
-    "fact": "מוכר ביותר מ-20 מדינות, ביניהן ארצות הברית, קנדה, צ'כיה, פולין, רוסיה, אוקראינה, פינלנד ועוד.",
+    "fact": "המסטיף הספרדי נוצר בחצי האי האיברי ככלב שמירה, שמטרתו הגנה על משק החי מפני זאבים וטורפים אחרים.",
     "fact_version": 3
   },
   {
@@ -1452,11 +1324,9 @@
     "name_en": "Galgo Español",
     "name_he": "גלגו ספרדי",
     "images": [
-      "images/galgo-espanol/1.jpg",
-      "images/galgo-espanol/2.jpg",
-      "images/galgo-espanol/3.jpg"
+      "images/galgo-espanol/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 29,
     "fact": "החל מהמאה ה-15 ואילך נשלחו כלבי גלגו ספרדיים במתנה למשפחת המלוכה באנגליה.",
     "fact_version": 3
@@ -1466,41 +1336,11 @@
     "name_en": "Sloughi",
     "name_he": "סלוגי",
     "images": [
-      "images/sloughi/1.jpg",
-      "images/sloughi/2.jpg",
-      "images/sloughi/3.jpg"
+      "images/sloughi/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 29,
     "fact": "הסלוגי הובא לאירופה ותורבת לראשונה על ידי הצרפתים, במאה ה-20.",
-    "fact_version": 3
-  },
-  {
-    "slug": "spanish-mastiff",
-    "name_en": "Spanish Mastiff",
-    "name_he": "מסטיף ספרדי",
-    "images": [
-      "images/spanish-mastiff/1.jpg",
-      "images/spanish-mastiff/2.jpg",
-      "images/spanish-mastiff/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 29,
-    "fact": "המסטיף הספרדי נוצר בחצי האי האיברי ככלב שמירה, שמטרתו הגנה על משק החי מפני זאבים וטורפים אחרים.",
-    "fact_version": 3
-  },
-  {
-    "slug": "mudi",
-    "name_en": "Mudi",
-    "name_he": "מודי",
-    "images": [
-      "images/mudi/1.jpg",
-      "images/mudi/2.jpg",
-      "images/mudi/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 29,
-    "fact": "המודי הופיע לראשונה במאה ה-19. נראה שהתפתחותו הייתה לא מתוכננת וכללה הזדווגות ספונטנית של כלבים מסוג פולי ופומי, וייתכן שגם כלבים אחרים.",
     "fact_version": 3
   },
   {
@@ -1508,13 +1348,23 @@
     "name_en": "Akbash",
     "name_he": "אקבש",
     "images": [
-      "images/akbash/1.jpg",
-      "images/akbash/2.jpg",
-      "images/akbash/3.jpg"
+      "images/akbash/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 29,
     "fact": "עם זאת, היו גם חוקרים שניסו להציע כי מקורו של הגזע בכלבים דמויי מסטיף שהתקיימו באימפריה החתית לפני 3000 שנה בשטחי טורקיה המודרנית.",
+    "fact_version": 3
+  },
+  {
+    "slug": "mudi",
+    "name_en": "Mudi",
+    "name_he": "מודי",
+    "images": [
+      "images/mudi/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 29,
+    "fact": "המודי הופיע לראשונה במאה ה-19. נראה שהתפתחותו הייתה לא מתוכננת וכללה הזדווגות ספונטנית של כלבים מסוג פולי ופומי, וייתכן שגם כלבים אחרים.",
     "fact_version": 3
   },
   {
@@ -1534,41 +1384,11 @@
     "name_en": "Manchester Terrier",
     "name_he": "מנצ'סטר טרייר",
     "images": [
-      "images/manchester-terrier/1.jpg",
-      "images/manchester-terrier/2.jpg",
-      "images/manchester-terrier/3.jpg"
+      "images/manchester-terrier/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 29,
     "fact": "",
-    "fact_version": 3
-  },
-  {
-    "slug": "english-springer-spaniel",
-    "name_en": "English Springer Spaniel",
-    "name_he": "ספרינגר ספניאל אנגלי",
-    "images": [
-      "images/english-springer-spaniel/1.jpg",
-      "images/english-springer-spaniel/2.jpg",
-      "images/english-springer-spaniel/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 28,
-    "fact": "הצבעים הנפוצים ביותר הם שילוב של חום וכבד עם לבן (Liver & White) או שחור עם לבן (Black & White).",
-    "fact_version": 3
-  },
-  {
-    "slug": "flat-coated-retriever",
-    "name_en": "Flat-Coated Retriever",
-    "name_he": "רטריבר חלק-שיער",
-    "images": [
-      "images/flat-coated-retriever/1.jpg",
-      "images/flat-coated-retriever/2.jpg",
-      "images/flat-coated-retriever/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 28,
-    "fact": "משלהי המאה ה-20 עלתה קרנו ככלב שעשועים.",
     "fact_version": 3
   },
   {
@@ -1576,41 +1396,47 @@
     "name_en": "Chesapeake Bay Retriever",
     "name_he": "צ'סאפיק ביי רטריבר",
     "images": [
-      "images/chesapeake-bay-retriever/1.jpg",
-      "images/chesapeake-bay-retriever/2.jpg",
-      "images/chesapeake-bay-retriever/3.jpg"
+      "images/chesapeake-bay-retriever/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 28,
     "fact": "פרוותו של הצ'ספיק ביי רטריבר הוא הנתון החשוב ביותר מבין כל התכונות כאשר שופטים את מבנה הגוף.",
     "fact_version": 3
   },
   {
-    "slug": "norfolk-terrier",
-    "name_en": "Norfolk Terrier",
-    "name_he": "נורפולק טרייר",
+    "slug": "flat-coated-retriever",
+    "name_en": "Flat-Coated Retriever",
+    "name_he": "רטריבר חלק-שיער",
     "images": [
-      "images/norfolk-terrier/1.jpg",
-      "images/norfolk-terrier/2.jpg",
-      "images/norfolk-terrier/3.jpg"
+      "images/flat-coated-retriever/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 28,
-    "fact": "",
+    "fact": "משלהי המאה ה-20 עלתה קרנו ככלב שעשועים.",
     "fact_version": 3
   },
   {
-    "slug": "cocker-spaniel",
-    "name_en": "cocker spaniel",
-    "name_he": "קוקר ספניאל",
+    "slug": "american-hairless-terrier",
+    "name_en": "American Hairless Terrier",
+    "name_he": "טרייר אמריקאי חסר שיער",
     "images": [
-      "images/cocker-spaniel/1.jpg",
-      "images/cocker-spaniel/2.jpg",
-      "images/cocker-spaniel/3.jpg"
+      "images/american-hairless-terrier/1.jpg"
     ],
-    "image_count": 3,
-    "sitelinks": 27,
-    "fact": "הקוקר ספניאל נחשב לאחד מגזעי הכלבים החכמים ביותר ולבעל אופי צייתן וחברותי ביותר.",
+    "image_count": 1,
+    "sitelinks": 28,
+    "fact": "מוכר ביותר מ-20 מדינות, ביניהן ארצות הברית, קנדה, צ'כיה, פולין, רוסיה, אוקראינה, פינלנד ועוד.",
+    "fact_version": 3
+  },
+  {
+    "slug": "english-springer-spaniel",
+    "name_en": "English Springer Spaniel",
+    "name_he": "ספרינגר ספניאל אנגלי",
+    "images": [
+      "images/english-springer-spaniel/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 28,
+    "fact": "הצבעים הנפוצים ביותר הם שילוב של חום וכבד עם לבן (Liver & White) או שחור עם לבן (Black & White).",
     "fact_version": 3
   },
   {
@@ -1618,13 +1444,23 @@
     "name_en": "Dutch Shepherd",
     "name_he": "רועה הולנדי",
     "images": [
-      "images/dutch-shepherd/1.jpg",
-      "images/dutch-shepherd/2.jpg",
-      "images/dutch-shepherd/3.jpg"
+      "images/dutch-shepherd/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 27,
     "fact": "ההולנדר הוא התחרותי ביותר מבין כלבי הרועים ולכן ניתן לראותו ממלא קשת רחבה של תפקידים שונים כגון - רעייה, כלב שמירה, גישוש, תחרויות משמעת, כגון ה-KNPV, ותחרויות זריזות.",
+    "fact_version": 3
+  },
+  {
+    "slug": "cocker-spaniel",
+    "name_en": "cocker spaniel",
+    "name_he": "קוקר ספניאל",
+    "images": [
+      "images/cocker-spaniel/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 27,
+    "fact": "הקוקר ספניאל נחשב לאחד מגזעי הכלבים החכמים ביותר ולבעל אופי צייתן וחברותי ביותר.",
     "fact_version": 3
   },
   {
@@ -1640,43 +1476,39 @@
     "fact_version": 3
   },
   {
-    "slug": "kangal-shepherd-dog",
-    "name_en": "Kangal Shepherd Dog",
-    "name_he": "כלב רועים קנגל",
-    "images": [
-      "images/kangal-shepherd-dog/1.jpg",
-      "images/kangal-shepherd-dog/2.jpg",
-      "images/kangal-shepherd-dog/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 27,
-    "fact": "השיטה הוכחה כיעילה ביותר, עם צמצום אובדן בעלי החיים ב-80 עד 100 אחוז בחוות בהן הוצבו הכלבים.",
-    "fact_version": 3
-  },
-  {
     "slug": "keeshond",
     "name_en": "Keeshond",
     "name_he": "קייסהונד",
     "images": [
-      "images/keeshond/1.jpg",
-      "images/keeshond/2.jpg",
-      "images/keeshond/3.jpg"
+      "images/keeshond/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 27,
     "fact": "נערה אנגליה בשם גיינדלין המילטון שהגיעה לחופשה בהולנד בשנת 1905 התאהבה בכלבים האלה והביאה איתה שני גורים לאנגליה.",
     "fact_version": 3
   },
   {
-    "slug": "mongrel",
-    "name_en": "mongrel",
-    "name_he": "כלב מעורב",
+    "slug": "kangal-shepherd-dog",
+    "name_en": "Kangal Shepherd Dog",
+    "name_he": "כלב רועים קנגל",
     "images": [
-      "images/mongrel/1.jpg"
+      "images/kangal-shepherd-dog/1.jpg"
     ],
     "image_count": 1,
-    "sitelinks": 26,
-    "fact": "כלבים אלו מזוהים בדרך כלל לפי הגזע שהם הכי דומים להם, כמו \"קולי-רועה\", גם אם מוצאם אינו ידוע.",
+    "sitelinks": 27,
+    "fact": "השיטה הוכחה כיעילה ביותר, עם צמצום אובדן בעלי החיים ב-80 עד 100 אחוז בחוות בהן הוצבו הכלבים.",
+    "fact_version": 3
+  },
+  {
+    "slug": "norfolk-terrier",
+    "name_en": "Norfolk Terrier",
+    "name_he": "נורפולק טרייר",
+    "images": [
+      "images/norfolk-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 27,
+    "fact": "",
     "fact_version": 3
   },
   {
@@ -1696,27 +1528,23 @@
     "name_en": "Picardy Shepherd",
     "name_he": "ברגר פיקרד",
     "images": [
-      "images/picardy-shepherd/1.jpg",
-      "images/picardy-shepherd/2.jpg",
-      "images/picardy-shepherd/3.jpg"
+      "images/picardy-shepherd/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 26,
     "fact": "",
     "fact_version": 3
   },
   {
-    "slug": "wire-fox-terrier",
-    "name_en": "Wire Fox Terrier",
-    "name_he": "פוקס טרייר מסומר שיער",
+    "slug": "mongrel",
+    "name_en": "mongrel",
+    "name_he": "כלב מעורב",
     "images": [
-      "images/wire-fox-terrier/1.jpg",
-      "images/wire-fox-terrier/2.jpg",
-      "images/wire-fox-terrier/3.jpg"
+      "images/mongrel/1.jpg"
     ],
-    "image_count": 3,
-    "sitelinks": 26,
-    "fact": "",
+    "image_count": 1,
+    "sitelinks": 25,
+    "fact": "כלבים אלו מזוהים בדרך כלל לפי הגזע שהם הכי דומים להם, כמו \"קולי-רועה\", גם אם מוצאם אינו ידוע.",
     "fact_version": 3
   },
   {
@@ -1724,13 +1552,23 @@
     "name_en": "Sussex Spaniel",
     "name_he": "ספניאל סאסקס",
     "images": [
-      "images/sussex-spaniel/1.jpg",
-      "images/sussex-spaniel/2.jpg",
-      "images/sussex-spaniel/3.jpg"
+      "images/sussex-spaniel/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 25,
     "fact": "הגזע הוא הספנייל היחיד שנוהג לילל ברגע שהוא מריח את ריח הטרף.",
+    "fact_version": 3
+  },
+  {
+    "slug": "wire-fox-terrier",
+    "name_en": "Wire Fox Terrier",
+    "name_he": "פוקס טרייר מסומר שיער",
+    "images": [
+      "images/wire-fox-terrier/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 25,
+    "fact": "",
     "fact_version": 3
   },
   {
@@ -1738,11 +1576,9 @@
     "name_en": "American Akita",
     "name_he": "אקיטה אמריקאית",
     "images": [
-      "images/american-akita/1.jpg",
-      "images/american-akita/2.jpg",
-      "images/american-akita/3.jpg"
+      "images/american-akita/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 24,
     "fact": "",
     "fact_version": 3
@@ -1752,11 +1588,9 @@
     "name_en": "English Shepherd",
     "name_he": "רועה אנגלי",
     "images": [
-      "images/english-shepherd/1.jpg",
-      "images/english-shepherd/2.jpg",
-      "images/english-shepherd/3.jpg"
+      "images/english-shepherd/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 23,
     "fact": "רועה אנגלי (באנגלית: English Shepherd) הוא גזע נדיר של כלב רועים, שמקורו בארצות הברית, ונראה לראשונה במאה ה-17. הוא צאצא של סוגי קולי שהובא לעולם בידי מתיישבים בריטים.",
     "fact_version": 3
@@ -1814,25 +1648,11 @@
     "name_en": "Rat Terrier",
     "name_he": "רט טרייר",
     "images": [
-      "images/rat-terrier/1.jpg",
-      "images/rat-terrier/2.jpg",
-      "images/rat-terrier/3.jpg"
-    ],
-    "image_count": 3,
-    "sitelinks": 19,
-    "fact": "התיעוד המוקדם ביותר הידוע של כלב לוכד חולדות בשם \"האץ'\", ששרידיו נמצאו בספינה מרי רוז, ספינת הדגל של הנרי השמיני, שהוטבעה ב-1545 ושוחזרה ב-1982. האץ' נחשב לכלב תערובת, שהובא לסיפון המרי רוז כדי לשלוט באוכלוסיית החולדות.",
-    "fact_version": 3
-  },
-  {
-    "slug": "pariah-dog",
-    "name_en": "Pariah dog",
-    "name_he": "פאריה",
-    "images": [
-      "images/pariah-dog/1.jpg"
+      "images/rat-terrier/1.jpg"
     ],
     "image_count": 1,
-    "sitelinks": 14,
-    "fact": "",
+    "sitelinks": 19,
+    "fact": "התיעוד המוקדם ביותר הידוע של כלב לוכד חולדות בשם \"האץ'\", ששרידיו נמצאו בספינה מרי רוז, ספינת הדגל של הנרי השמיני, שהוטבעה ב-1545 ושוחזרה ב-1982. האץ' נחשב לכלב תערובת, שהובא לסיפון המרי רוז כדי לשלוט באוכלוסיית החולדות.",
     "fact_version": 3
   },
   {
@@ -1860,6 +1680,18 @@
     "fact_version": 3
   },
   {
+    "slug": "pariah-dog",
+    "name_en": "Pariah dog",
+    "name_he": "פאריה",
+    "images": [
+      "images/pariah-dog/1.jpg"
+    ],
+    "image_count": 1,
+    "sitelinks": 13,
+    "fact": "",
+    "fact_version": 3
+  },
+  {
     "slug": "perro-majorero",
     "name_en": "Perro majorero",
     "name_he": "פררו מג'ירו",
@@ -1876,11 +1708,9 @@
     "name_en": "Teddy Roosevelt Terrier",
     "name_he": "טרייר טדי רוזוולט",
     "images": [
-      "images/teddy-roosevelt-terrier/1.jpg",
-      "images/teddy-roosevelt-terrier/2.jpg",
-      "images/teddy-roosevelt-terrier/3.jpg"
+      "images/teddy-roosevelt-terrier/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 11,
     "fact": "",
     "fact_version": 3
@@ -1890,11 +1720,9 @@
     "name_en": "Morkie",
     "name_he": "מורקי",
     "images": [
-      "images/morkie/1.jpg",
-      "images/morkie/2.jpg",
-      "images/morkie/3.jpg"
+      "images/morkie/1.jpg"
     ],
-    "image_count": 3,
+    "image_count": 1,
     "sitelinks": 10,
     "fact": "מקורו של כלב המורקי בארצות הברית של שנות ה-90, והוא פופולרי בעיקר בארצות הברית וקנדה בשני העשורים האחרונים.",
     "fact_version": 3

@@ -30,7 +30,8 @@ MAX_BREEDS = 200
 IMAGES_PER_BREED = 1
 # Breeds that are easy to mix up with a look-alike get extra photos, so the
 # quiz shows a different picture each time instead of one that gets memorised.
-HARD_IMAGES = 3
+# Set to 1: the extra Commons photos were poor (puppies, groups, odd shots).
+HARD_IMAGES = 1
 HARD_BREEDS = set("""
 german-shepherd belgian-shepherd belgian-malinois dutch-shepherd white-swiss-shepherd
 saarloos-wolfdog shepweiler picardy-shepherd siberian-husky alaskan-malamute akita
