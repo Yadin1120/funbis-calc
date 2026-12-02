@@ -384,12 +384,49 @@ function startLevel(i) {
   showQuestion();
 }
 
+/* Look-alike families. Wrong answers are drawn from the breed's own family
+   first, so a husky is set against a malamute and a samoyed rather than a pug
+   that can be ruled out at a glance. Kept here, not in breeds.json, so that
+   re-running the data fetch does not wipe it. */
+const LOOKALIKE = {
+  wolf_shepherd: "german-shepherd belgian-shepherd belgian-malinois dutch-shepherd white-swiss-shepherd saarloos-wolfdog shepweiler picardy-shepherd",
+  spitz: "siberian-husky alaskan-malamute samoyed akita american-akita shiba-inu japanese-spitz german-spitz keeshond chow-chow schipperke",
+  primitive: "dingo basenji canaan-dog new-guinea-singing-dog pariah-dog thai-ridgeback telomian xoloitzcuintle mongrel",
+  retriever_setter: "labrador-retriever golden-retriever flat-coated-retriever chesapeake-bay-retriever english-setter irish-setter gordon-setter",
+  spaniel: "english-cocker-spaniel cocker-spaniel field-spaniel sussex-spaniel english-springer-spaniel cavalier-king-charles-spaniel",
+  pointer: "german-shorthaired-pointer vizsla weimaraner rhodesian-ridgeback dalmatian spinone-italiano",
+  scenthound: "beagle basset-hound bloodhound dachshund",
+  sighthound: "afghan-hound greyhound whippet italian-greyhound saluki sloughi azawakh borzoi galgo-espanol irish-wolfhound",
+  mastiff: "bullmastiff english-mastiff neapolitan-mastiff dogue-de-bordeaux spanish-mastiff cane-corso great-dane shar-pei perro-majorero",
+  bully: "bulldog french-bulldog american-bulldog boston-terrier pug boxer bull-terrier american-pit-bull-terrier american-staffordshire-terrier staffordshire-bull-terrier dogo-argentino",
+  black_tan: "dobermann rottweiler miniature-pinscher manchester-terrier rat-terrier teddy-roosevelt-terrier",
+  white_guardian: "pyrenean-mountain-dog abruzzo-maremma-sheepdog akbash aidi kangal-shepherd-dog",
+  mountain: "st-bernard newfoundland-dog bernese-mountain-dog caucasian-shepherd-dog central-asian-shepherd-dog bucovina-shepherd-dog mioritic himalayan-sheepdog",
+  shaggy: "puli komondor bergamasco-shepherd old-english-sheepdog bearded-collie bouvier-des-flandres portuguese-water-dog poodle",
+  herding: "border-collie australian-shepherd rough-collie shetland-sheepdog australian-kelpie australian-cattle-dog australian-stumpy-tail-cattle-dog welsh-corgi english-shepherd mudi pumi beauceron",
+  terrier: "airedale-terrier irish-terrier fox-terrier wire-fox-terrier jack-russell-terrier border-terrier cairn-terrier scottish-terrier norfolk-terrier american-hairless-terrier",
+  small_white: "maltese bichon-frise bolognese west-highland-white-terrier",
+  toy_flatface: "shih-tzu lhasa-apso pekingese japanese-chin griffon-bruxellois tibetan-terrier",
+  toy_tiny: "yorkshire-terrier morkie chihuahua papillon chinese-crested-dog",
+};
+const FAMILY = {};
+for (const [family, list] of Object.entries(LOOKALIKE)) {
+  for (const slug of list.split(" ")) FAMILY[slug] = family;
+}
+
 function showQuestion() {
   const breed = round[index];
-  // Distractors come from the same level, so a famous name never gives itself
-  // away among obscure ones.
-  const pool = neighbourhood(level).filter((b) => b.slug !== breed.slug);
-  const others = pick(pool, OPTION_COUNT - 1);
+  // Look-alikes first, from anywhere in the game; only if the family is too
+  // small to fill every slot are the rest topped up from neighbouring levels.
+  const all = levels.flat();
+  const family = FAMILY[breed.slug];
+  const alike = family ? all.filter((b) => b.slug !== breed.slug && FAMILY[b.slug] === family) : [];
+  let others = pick(alike, OPTION_COUNT - 1);
+  if (others.length < OPTION_COUNT - 1) {
+    const taken = new Set([breed.slug, ...others.map((b) => b.slug)]);
+    const pool = neighbourhood(level).filter((b) => !taken.has(b.slug));
+    others = others.concat(pick(pool, OPTION_COUNT - 1 - others.length));
+  }
   const choices = shuffle([breed, ...others]);
 
   $("qnum").textContent = index + 1;
