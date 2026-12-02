@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>חידון גזעי כלבים</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="חידון גזעים">
 <style>
   :root {
     --bg: #fff9ec;
@@ -162,6 +165,13 @@
     color: var(--muted); cursor: pointer;
   }
 
+  button.practice {
+    margin-top: 14px; width: 100%; padding: 14px;
+    font-family: inherit; font-size: 1rem; font-weight: 700;
+    background: #fdeeee; color: #a52f2f;
+    border: 2px solid #f3c4c4; border-radius: 12px; cursor: pointer;
+  }
+
   .end { text-align: center; padding: 28px 16px; }
   .end .big { font-size: 2.6rem; font-weight: 800; color: var(--accent); margin: 6px 0; }
   .note { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
@@ -185,6 +195,7 @@
     </header>
     <p class="lead" id="mapLead"></p>
     <div class="levels" id="levels"></div>
+    <button class="practice hidden" id="practice" type="button"></button>
     <p class="lead" id="mapNote" style="margin-top:16px"></p>
   </div>
 
@@ -226,8 +237,11 @@ const STORE_KEY = "dogQuizProgress";
 const DATA_ROOT = "../";
 
 let levels = [];                // array of breed arrays, easiest level first
-let progress = { cleared: {} }; // level index -> best score
+let progress = { cleared: {}, mistakes: {} }; // level -> best score; slug -> times missed
 let level = 0;
+let mode = "level";            // "level" or "practice"
+const PRACTICE_SIZE = 10;
+let levelOf = {};              // slug -> level index, for practice distractors
 let round = [];
 let index = 0;
 let points = 0;
@@ -256,6 +270,18 @@ function loadProgress() {
   } catch (err) { /* private mode, blocked storage */ }
   if (!progress || typeof progress !== "object") progress = { cleared: {} };
   if (!progress.cleared) progress.cleared = {};
+  if (!progress.mistakes) progress.mistakes = {};
+}
+
+/* Ask the browser not to evict our storage. Safari otherwise clears a site's
+   saved data after about a week without a visit (not for a home-screen app). */
+function askPersistence() {
+  try { navigator.storage?.persist?.(); } catch (err) { /* unsupported */ }
+}
+
+function practiceList() {
+  const all = levels.flat();
+  return all.filter((b) => progress.mistakes[b.slug]);
 }
 
 function saveProgress() {
@@ -327,7 +353,9 @@ async function load() {
     return;
   }
 
+  levels.forEach((pool, i) => pool.forEach((b) => { levelOf[b.slug] = i; }));
   loadProgress();
+  askPersistence();
   $("loading").classList.add("hidden");
   showMap();
 }
@@ -343,6 +371,7 @@ function stars(score) {
 function showMap() {
   $("game").classList.add("hidden");
   $("end").classList.add("hidden");
+  $("again").classList.remove("hidden");
   $("map").classList.remove("hidden");
 
   const cleared = levels.filter((_, i) => progress.cleared[i] >= PASS_MARK).length;
@@ -369,9 +398,31 @@ function showMap() {
     if (open) button.onclick = () => startLevel(i);
     box.appendChild(button);
   });
+
+  const missed = practiceList().length;
+  $("practice").classList.toggle("hidden", missed === 0);
+  $("practice").textContent = "🔁 תרגול טעויות (" + missed + " גזעים)";
+}
+
+$("practice").onclick = () => startPractice();
+
+function startPractice() {
+  const list = practiceList();
+  if (!list.length) return showMap();
+  mode = "practice";
+  round = pick(list, PRACTICE_SIZE);
+  index = 0;
+  points = 0;
+  $("map").classList.add("hidden");
+  $("end").classList.add("hidden");
+  $("game").classList.remove("hidden");
+  $("qtotal").textContent = round.length;
+  $("levelTitle").textContent = "תרגול טעויות";
+  showQuestion();
 }
 
 function startLevel(i) {
+  mode = "level";
   level = i;
   round = shuffle(levels[i]);
   index = 0;
@@ -424,7 +475,8 @@ function showQuestion() {
   let others = pick(alike, OPTION_COUNT - 1);
   if (others.length < OPTION_COUNT - 1) {
     const taken = new Set([breed.slug, ...others.map((b) => b.slug)]);
-    const pool = neighbourhood(level).filter((b) => !taken.has(b.slug));
+    const home = mode === "practice" ? (levelOf[breed.slug] ?? 0) : level;
+    const pool = neighbourhood(home).filter((b) => !taken.has(b.slug));
     others = others.concat(pick(pool, OPTION_COUNT - 1 - others.length));
   }
   const choices = shuffle([breed, ...others]);
@@ -467,6 +519,15 @@ function answer(button, choice, breed) {
   buttons.forEach((b) => { b.disabled = true; });
 
   const right = choice.slug === breed.slug;
+  // Mistakes are saved on the spot, so leaving mid-level loses none of them.
+  // A breed leaves the practice list once it is answered right in practice.
+  if (!right) {
+    progress.mistakes[breed.slug] = (progress.mistakes[breed.slug] || 0) + 1;
+    saveProgress();
+  } else if (mode === "practice" && progress.mistakes[breed.slug]) {
+    delete progress.mistakes[breed.slug];
+    saveProgress();
+  }
   if (right) {
     points++;
     button.classList.add("correct");
@@ -494,10 +555,12 @@ $("next").onclick = () => {
   showQuestion();
 };
 
-$("again").onclick = () => startLevel(level);
+$("again").onclick = () => (mode === "practice" ? startPractice() : startLevel(level));
 $("toMap").onclick = showMap;
 
 function finish() {
+  if (mode === "practice") return finishPractice();
+  $("again").textContent = "שחק שוב את השלב";
   if (points > (progress.cleared[level] || 0)) {
     progress.cleared[level] = points;
     saveProgress();
@@ -515,6 +578,20 @@ function finish() {
     !passed ? "צריך " + PASS_MARK + " תשובות נכונות כדי לפתוח את השלב הבא." :
     last ? "סיימת את כל השלבים. אתה מומחה כלבים." :
     "שלב " + (level + 2) + " נפתח.";
+}
+
+function finishPractice() {
+  $("game").classList.add("hidden");
+  $("end").classList.remove("hidden");
+  $("finalScore").textContent = points;
+  $("finalTotal").textContent = round.length;
+  const left = practiceList().length;
+  $("endTitle").textContent = "תרגול טעויות";
+  $("verdict").textContent = left
+    ? "נשארו " + left + " גזעים ברשימת הטעויות."
+    : "רשימת הטעויות ריקה. כל הכבוד.";
+  $("again").textContent = "עוד סבב תרגול";
+  $("again").classList.toggle("hidden", left === 0);
 }
 
 load();
