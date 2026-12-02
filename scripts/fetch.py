@@ -28,6 +28,28 @@ import urllib.request
 
 MAX_BREEDS = 200
 IMAGES_PER_BREED = 1
+# Breeds that are easy to mix up with a look-alike get extra photos, so the
+# quiz shows a different picture each time instead of one that gets memorised.
+HARD_IMAGES = 3
+HARD_BREEDS = set("""
+german-shepherd belgian-shepherd belgian-malinois dutch-shepherd white-swiss-shepherd
+saarloos-wolfdog shepweiler picardy-shepherd siberian-husky alaskan-malamute akita
+american-akita shiba-inu japanese-spitz german-spitz keeshond samoyed
+labrador-retriever golden-retriever flat-coated-retriever chesapeake-bay-retriever
+english-setter irish-setter gordon-setter english-cocker-spaniel cocker-spaniel
+field-spaniel sussex-spaniel english-springer-spaniel vizsla weimaraner
+rhodesian-ridgeback greyhound whippet italian-greyhound saluki sloughi galgo-espanol
+azawakh bullmastiff english-mastiff cane-corso dogue-de-bordeaux neapolitan-mastiff
+spanish-mastiff american-pit-bull-terrier american-staffordshire-terrier
+staffordshire-bull-terrier american-bulldog dogo-argentino pyrenean-mountain-dog
+abruzzo-maremma-sheepdog akbash kangal-shepherd-dog aidi caucasian-shepherd-dog
+central-asian-shepherd-dog maltese bichon-frise bolognese fox-terrier
+wire-fox-terrier jack-russell-terrier irish-terrier airedale-terrier border-terrier
+cairn-terrier norfolk-terrier yorkshire-terrier morkie border-collie
+australian-kelpie english-shepherd rough-collie shetland-sheepdog puli pumi mudi
+komondor bergamasco-shepherd canaan-dog pariah-dog dingo new-guinea-singing-dog
+manchester-terrier miniature-pinscher rat-terrier teddy-roosevelt-terrier
+""".split())
 REQUEST_DELAY = 1.0
 TIMEOUT = 60
 # Wikimedia answers 429 when it thinks we are hammering it. A single 429 used
@@ -431,11 +453,12 @@ def main():
         name = breed["name_en"]
         slug = slugify(name)
         directory = os.path.join(IMAGES_DIR, slug)
+        wanted = HARD_IMAGES if slug in HARD_BREEDS else IMAGES_PER_BREED
 
-        dropped = trim_extras(directory, IMAGES_PER_BREED)
+        dropped = trim_extras(directory, wanted)
         present = existing_images(directory)
-        if len(present) >= IMAGES_PER_BREED:
-            paths = ["images/%s/%s" % (slug, f) for f in present[:IMAGES_PER_BREED]]
+        if len(present) >= wanted:
+            paths = ["images/%s/%s" % (slug, f) for f in present[:wanted]]
             note = " (cached)" if not dropped else " (cached, %d pruned)" % dropped
             print("[%d/%d] %s -- %d images%s" % (index, total, name, len(paths), note))
             dataset.append({
@@ -459,11 +482,11 @@ def main():
                 seen_titles.add(title)
                 candidates.append(thumb_url(breed["image"]))
 
-        if breed["commons"] and len(candidates) < IMAGES_PER_BREED:
+        if breed["commons"] and len(candidates) < wanted:
             try:
                 candidates.extend(category_thumbs(
                     breed["commons"],
-                    IMAGES_PER_BREED - len(candidates),
+                    wanted - len(candidates),
                     seen_titles,
                 ))
             except FETCH_ERRORS as exc:
@@ -488,13 +511,13 @@ def main():
                 failed = True
                 continue
             paths.append("images/%s/%s" % (slug, filename))
-            if len(paths) >= IMAGES_PER_BREED:
+            if len(paths) >= wanted:
                 break
 
         # Whatever ended up in the directory is the truth, including photos a
         # previous run fetched and this one could not reach.
         present = existing_images(directory)
-        paths = ["images/%s/%s" % (slug, f) for f in present[:IMAGES_PER_BREED]]
+        paths = ["images/%s/%s" % (slug, f) for f in present[:wanted]]
 
         print("[%d/%d] %s -- %d images" % (index, total, name, len(paths)))
         if failed or not paths:
